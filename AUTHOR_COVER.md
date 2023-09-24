@@ -1,1 +1,1 @@
-![forest-in-the-rain](https://github.com/qrkourier/qrkourier.github.io/assets/1434400/e41445e8-46bd-4cd5-b027-e4e5a5008e66)
+![forest-in-the-rain-focus-blur](https://github.com/qrkourier/qrkourier.github.io/assets/1434400/e6b42272-75b0-4b3c-8ab8-2a23be94d45f)
